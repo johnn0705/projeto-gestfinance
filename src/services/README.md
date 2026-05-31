@@ -1,0 +1,1 @@
+Camada destinada a futuras integracoes com API e banco de dados.
